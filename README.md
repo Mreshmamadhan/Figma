@@ -169,6 +169,7 @@ index.html
 ```
 
 ## OUTPUT:
+![alt text](<Screenshot (64).png>)
 
 
 ## RESULT:
